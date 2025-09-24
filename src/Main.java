@@ -29,14 +29,16 @@ public class Main {
         // Задача 6
         System.out.println("задача 6");
         for (int i = 7; i <= 98; i = i + 7) {
-            System.out.println("Итерация цикла " + i);
+            System.out.print(i + " ");
         }
         // Задача 7
-        System.out.println("задача 7");
+        System.out.println(" ");
+        System.out.println("задача 7 ");
         for (int i = 1; i <= 521; i = i * 2) {
-            System.out.println("Итерация цикла " + i);
+            System.out.print(i + " ");
         }
         // Задача 8
+        System.out.println(" ");
         System.out.println("задача 8");
         int savings = 29000;
         int sum = 0;
